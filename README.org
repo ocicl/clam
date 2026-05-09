@@ -1,0 +1,9 @@
+* clam
+
+A Common Lisp project named Clam.
+
+|---------+------------------------------------------------------------|
+| source  | git:https://codeberg.org/thegreatcatadorer/cluster.git    |
+| commit  | 0000000                                                    |
+| systems | clam                                                      |
+|---------+------------------------------------------------------------|
